@@ -1,0 +1,99 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 16px;
+}
+
+.menu-header {
+  background-color: #8b4513;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.menu-header h1 {
+  font-size: 50px;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.menu-header p {
+  font-size: 15px;
+  color: white;
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.menu-category {
+  margin-bottom: 50px;
+}
+
+.menu-category h2 {
+  background-color: orange;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.menu-item:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 16px;
+}
+
+.menu-item h3 {
+  color: #8b4513;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.menu-item p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.menu-item .harga {
+  font-size: 20px;
+  font-weight: bold;
+  color: chocolate;
+  text-align: right;
+}
+
+.menu-footer {
+  text-align: center;
+  padding: 30px;
+  background-color: #8b4513;
+  color: white;
+  margin-top: 35px;
+}
